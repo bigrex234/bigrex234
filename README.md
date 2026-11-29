@@ -1,16 +1,158 @@
-## Hi there 👋
+# Hey, I'm Rex! 👋
 
-<!--
-**bigrex234/bigrex234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Student | Developer | Video Editor | Creative**
 
-Here are some ideas to get you started:
+I'm a 200-level Software Engineering student at the Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building practical software, exploring cybersecurity, creating AI-powered applications, and combining technology with creativity.
+
+I enjoy turning ideas into real projects, learning how systems work under the hood, and developing tools that solve everyday problems.
+
+Currently focused on backend engineering, Python, cybersecurity, and cloud technologies.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Software Engineering student at FUNAAB.
+- 🐍 Python developer and aspiring backend engineer.
+- 🔐 Interested in cybersecurity, security monitoring, and threat detection.
+- 🌐 Building full-stack web applications with Flask and modern web technologies.
+- 🤖 Exploring AI integrations and intelligent software systems.
+- 🎬 Video editor and motion graphics creator with experience in After Effects.
+- 🚀 Always learning, experimenting, and building new things.
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+
+- Python
+- JavaScript
+- C++ (Learning)
+- HTML & CSS
+
+**Backend & Database**
+
+- Flask
+- SQLAlchemy
+- SQLite
+
+**Development Tools**
+
+- Git & GitHub
+- Visual Studio Code
+- Vercel
+
+**Creative Tools**
+
+- Adobe After Effects
+- Sapphire
+- Boris Continuum
+- Magic Bullet Looks
+
+**Currently Exploring**
+
+- Cybersecurity
+- Linux
+- Cloud Engineering
+- Docker
+- AWS
+- Artificial Intelligence
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 SENTINEL — Security Monitoring System
+
+A Python-based security monitoring application that records login activity, detects suspicious authentication patterns, and displays security alerts.
+
+Built to explore cybersecurity concepts, authentication monitoring, and backend security engineering.
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS.
+
+[View SENTINEL on GitHub](https://github.com/bigrex234/sentinel-security-monitor)
+
+### 🌐 FUNAAB ONE — Campus Platform
+
+A digital platform built for FUNAAB students, designed to bring campus interactions, information, and student-focused services together.
+
+Features include a campus feed, user profiles, media posts, marketplace functionality, tutorials, and campus updates.
+
+[Visit FUNAAB ONE](https://funaab-one.vercel.app/)
+
+### 🤖 Rex AI — AI Assistant
+
+A conversational AI application built with Flask and integrated with the Groq API.
+
+The platform includes user authentication, chat history, AI model integration, text-to-speech capabilities, and document export.
+
+**Technologies:** Python, Flask, Groq API, SQLAlchemy, SQLite, JavaScript.
+
+[Visit Rex AI](https://rex-one-ai.vercel.app/)
+
+### 📚 Rex Academic System — Student Productivity Platform
+
+A web-based academic productivity system designed to help students organize their academic activities and keep track of their class schedules.
+
+The application features a live next-class timetable and a custom interface inspired by anime aesthetics.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+[Visit Rex Academic System](https://rex-academic-system.vercel.app/)
+
+### 🎌 AnimeX — Anime Web Application
+
+An anime-focused web application built to explore the intersection of web development, entertainment, and anime culture.
+
+[Visit AnimeX](https://animex-inky.vercel.app/)
+
+### 💼 Rex Portfolio — Developer Portfolio
+
+A personal portfolio showcasing my development projects, creative work, and professional experience.
+
+[Visit My Portfolio](https://rex-port-final.vercel.app/)
+
+---
+
+## 🎬 Creative Work
+
+Beyond software development, I'm also a video editor specializing in:
+
+- Motion graphics and typography.
+- Anime music videos (AMVs).
+- Velocity and phonk edits.
+- Promotional videos and visual effects.
+
+I enjoy combining software engineering with motion design to create unique digital experiences.
+
+---
+
+## 📈 My Developer Journey
+
+My goal is to become a highly skilled software engineer and build technology that makes a meaningful impact.
+
+I'm currently focused on:
+
+- Building real-world software projects.
+- Improving my backend engineering skills.
+- Learning cybersecurity and cloud technologies.
+- Exploring AI-powered applications.
+- Studying software architecture and open-source projects.
+- Developing my problem-solving and engineering abilities.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on interesting projects, learning from other developers, and exploring new opportunities in technology and creative media.
+
+**GitHub:** [@bigrex234](https://github.com/bigrex234)
+
+**Portfolio:** [Rex — Developer, Video Editor & Creative](https://rex-port-final.vercel.app/)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my journey as I continue building, learning, and creating.
