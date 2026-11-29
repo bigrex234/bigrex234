@@ -67,6 +67,81 @@ Currently focused on backend engineering, Python, cybersecurity, and cloud techn
 
 ## 🚀 Featured Projects
 
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 [SENTINEL — Security Monitoring](https://github.com/bigrex234/sentinel-security-monitor)
+
+A Python and Flask learning project for recording login activity, detecting suspicious authentication patterns, and investigating IP addresses.
+
+**Stack:** Python · Flask · SQLite
+
+</td>
+<td width="50%" valign="top">
+
+### 🌿 [FUNAAB ONE — Campus Community](https://github.com/bigrex234/Funaab-One)
+
+A student-focused campus platform with social features, communities, messaging, marketplace tools, and an AI assistant.
+
+**Stack:** Python · Flask · PostgreSQL/Supabase · JavaScript
+
+[Live app](https://funaab-one.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Rex AI — AI Assistant](https://github.com/bigrex234/Rex-AI)
+
+A conversational AI application with chat history, model integration, text-to-speech, and document export.
+
+**Stack:** Python · Flask · Groq API · SQLAlchemy
+
+[Live app](https://rex-one-ai.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎌 [AnimeX — Anime Discovery](https://github.com/bigrex234/Anime-X)
+
+A Flask anime discovery application with search, watchlists, schedules, user authentication, and a rights-conscious catalogue.
+
+**Stack:** Python · Flask · Supabase · JavaScript
+
+[Live app](https://animex-inky.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 [REX NASA APOD](https://github.com/bigrex234/REX-NASA_APOD)
+
+A Python CLI that fetches NASA's Astronomy Picture of the Day and lets users explore entries by date.
+
+**Stack:** Python · NASA APOD API · Requests
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 [Rex Academic System](https://github.com/bigrex234/rex-academic-system)
+
+A student productivity web app for organizing academic activities and class schedules.
+
+**Stack:** HTML · CSS · JavaScript
+
+[Live app](https://rex-academic-system.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+</div>
+
 ### 🔐 SENTINEL — Security Monitoring System
 
 A Python-based security monitoring application that records login activity, detects suspicious authentication patterns, and displays security alerts.
