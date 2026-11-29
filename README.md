@@ -2,7 +2,7 @@
 
 **Software Engineering Student | Developer | Video Editor | Creative**
 
-I'm a 200-level Software Engineering student at the Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria.
+I'm a  Software Engineering student at the Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria.
 
 I'm passionate about building practical software, exploring cybersecurity, creating AI-powered applications, and combining technology with creativity.
 
